@@ -1,0 +1,5 @@
+{
+  "name": " Podcaster AI",
+  "description": "An AI-powered podcast generation application that allows users to create, store, and discover audio content. Users can generate podcasts from text, manage their creations, and explore a library of generated content.",
+  "requestFramePermissions": []
+}
